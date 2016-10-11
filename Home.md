@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki ApplicaSuite !
 
 
-##Introduction
+##Wiki Doc
 
 ####ApplicaSuite : applications et modules logiciels pour la conception et la maintenance des systèmes.
 
